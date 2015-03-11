@@ -14,3 +14,11 @@ The future of DE's for computercraft, a look-like interface of
 early Mac OS. The developer has not confirmed development, since
 it has been paused. The release and download have not been confirmed
 either.
+
+# CraftBang for GlassShell
+
+Enjoy Glass with a wonderful environment. As this is only and built
+as a DE, for CraftOS. It fits perfectly with CraftBang. This is
+the recommended version that users should get. You can install it manually, but not
+supported by using the CraftBang forum post. It is currently in beta
+stage for optimizations for the GlassShell.
